@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vm-orchestrator-cli"
+version = "0.1.0"
+description = "Terminal client for the VM Orchestrator backend API"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+  { name = "HatoriAuditore" }
+]
+dependencies = []
+
+[project.scripts]
+vm-orchestrator-cli = "vm_orchestrator_cli.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "."}
+
+[tool.setuptools.packages.find]
+where = ["."]
